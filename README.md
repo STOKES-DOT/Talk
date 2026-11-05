@@ -24,6 +24,7 @@ outside this repository.
 | 2026-08-20 | From Skills to Loop: Auto-Research, LLM+Wiki, and Agentic Infrastructure for Materials Discovery | [2026_08_20GroupMeeting.pdf](2026_08_20GroupMeeting.pdf) |
 | 2026-09-11 | Environment-Adaptive Atomic Orbital Basis Function and Agent Auto-Research for Molecular Design | [2026_09_11GroupMeeting.pdf](2026_09_11GroupMeeting.pdf) |
 | 2026-10-30 | Variational Training of Environment-Adaptive Atomic Orbital Bases, Agentic XC Functional Design with iKS, and Differentiable Electronic Structure with GradSCF | [2026_10_30GroupMeeting.pdf](2026_10_30GroupMeeting.pdf) |
+| 2026-11-05 | Automatic Differentiation for Electronic Structure: GradSCF Introductory Tutorial | [GradSCF_intro_tutor.pdf](GradSCF_intro_tutor.pdf) |
 
 ## Talk Records
 
@@ -129,3 +130,11 @@ outside this repository.
 - Inverse Kohn-Sham and Wu-Yang reference construction, with fixed-reference and self-consistent XC-functional training workflows
 - GradSCF architecture: shared HF/DFT foundations, differentiable integral inputs, numerical solvers, and response workflows for new methods
 - Benzene CIS vibronic absorption spectra with Franck-Condon and Herzberg-Teller intensity contributions
+
+### 2026-11-05: Automatic Differentiation for Electronic Structure: GradSCF Introductory Tutorial
+
+- Automatic differentiation for nuclear, field and model-parameter derivatives, including JVP/VJP computation graphs and MLP backpropagation
+- GradSCF modules, shared integral interfaces and differentiable solvers for electronic-structure method development
+- End-to-end learning of MACE-based NNAO contractions through integrals and SCF energy
+- NNAO dimer interactions, frozen-basis BSSE, reaction profiles, and accuracy versus AO-basis size
+- GradTDDFT neural XC functionals, implicit SCF/TDA differentiation, S1-supervised excitation benchmarks and post-training absorption spectra
